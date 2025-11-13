@@ -1,1 +1,1 @@
-Welcome to the mapauss.github.io wiki!
+¡Welcome to the mapauss.github.io wiki!
